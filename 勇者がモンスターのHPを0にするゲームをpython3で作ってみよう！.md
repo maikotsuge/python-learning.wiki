@@ -9,6 +9,11 @@
 * [オブジェクト指向完全攻略(カプセル化/継承/ポリモーフィズム)](https://www.sejuku.net/blog/10188)
 * [ようこそPythonの世界へ](http://tiginkgo.hateblo.jp/entry/2017/11/07/131502)
 
+## プロジェクト名
+```
+turn-battle
+```
+
 ## ゲーム仕様
 
 ### モンスターについて
